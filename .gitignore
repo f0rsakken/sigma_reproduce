@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VCS build artifacts
+rtl/sim/csrc/
+rtl/sim/simv
+rtl/sim/simv.daidir/
+rtl/sim/simv.vdb/
+rtl/sim/DVEfiles/
+rtl/sim/inter.vpd
+rtl/sim/ucli.key
+rtl/sim/vcs.key
+rtl/sim/vcs.prof
+rtl/sim/silotiLog/
+
+# VCS simulation outputs (generated on each run)
+rtl/sim/*.log
+rtl/sim/*.out
+rtl/sim/*.vpd
+rtl/sim/*.fsdb
+rtl/sim/novas.conf
+rtl/sim/novas.rc
+rtl/sim/novas_dump.log
+rtl/sim/verdiLog/
+
+# Verdi logs at rtl/ level
+rtl/verdiLog/
+rtl/novas.conf
+rtl/novas.rc
+
+# Co-sim generated output
+co_sim/cosim_result.log
+
+# Unused .md files
+README.md
+summary.md
+fan_multigroup_report.md
+perf_report.md
+
+# PDFs
+*.pdf
+
+# Claude Code internal
+.claude/
